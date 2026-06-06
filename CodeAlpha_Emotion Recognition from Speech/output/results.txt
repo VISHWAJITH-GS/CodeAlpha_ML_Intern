@@ -1,0 +1,3 @@
+Emotion Recognition CNN Results:
+Accuracy: 0.9097
+Loss: 0.2777

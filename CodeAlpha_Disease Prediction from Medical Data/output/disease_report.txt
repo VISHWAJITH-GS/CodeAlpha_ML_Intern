@@ -1,0 +1,11 @@
+Heart Disease Prediction RF
+Accuracy: 0.8667
+
+              precision    recall  f1-score   support
+
+           0       0.89      0.89      0.89        35
+           1       0.84      0.84      0.84        25
+
+    accuracy                           0.87        60
+   macro avg       0.86      0.86      0.86        60
+weighted avg       0.87      0.87      0.87        60

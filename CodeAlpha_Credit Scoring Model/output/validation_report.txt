@@ -1,0 +1,10 @@
+Credit Scoring Model Results:
+
+              precision    recall  f1-score   support
+
+           0       0.95      0.99      0.97     28044
+           1       0.60      0.17      0.27      1956
+
+    accuracy                           0.94     30000
+   macro avg       0.77      0.58      0.62     30000
+weighted avg       0.92      0.94      0.92     30000

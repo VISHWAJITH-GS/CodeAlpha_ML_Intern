@@ -1,0 +1,3 @@
+Fashion MNIST CNN
+Test Accuracy: 0.9190
+Loss: 0.2195
